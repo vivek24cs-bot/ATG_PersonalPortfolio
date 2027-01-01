@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
+  <title>Vivek Singh | Portfolio</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <!-- Navigation Bar -->
   <header class="navbar">
-    <div class="logo">MyPortfolio</div>
+    <div class="logo">Vivek Singh</div>
     <nav>
       <ul class="nav-links">
         <li><a href="#home">Home</a></li>
@@ -20,28 +20,71 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">🌙</button>
+    <button id="theme-toggle" class="theme-switch" aria-label="Toggle dark mode" aria-pressed="false">
+      <span class="icon sun">☀️</span>
+      <span class="icon moon">🌙</span>
+      <span class="knob"></span>
+    </button>
   </header>
 
   <!-- Home -->
   <section id="home" class="section">
-    <h1>Hi, I'm Your Name</h1>
-    <p>Web Developer | Student</p>
+    <h1>Hi, I'm Vivek Singh</h1>
+    <p class="tagline">Computer Science Student | Web Developer</p>
+    <p> 
+      Motivated and detail-oriented Computer Science student with a CGPA of 8.54 and web development internship experience at AITechGen. 
+      Quick learner who enjoys building practical projects and applying technical skills to solve real problems in a collaborative team.   
+      I build practical web projects and enjoy turning ideas into working applications.
+    </p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
   </section>
 
   <!-- About -->
   <section id="about" class="section">
     <h2>About Me</h2>
-    <p>Write something about yourself here.</p>
+    <p>
+      Motivated and detail-oriented Computer Science student (TYCS, B.Sc. CS, expected 2027)
+      with a CGPA of 8.54. I completed a one-month web development internship at AI Tech Gen
+      Technologies, building web projects hands-on. I am a quick learner who enjoys building
+      practical projects and applying technical skills to solve real problems in a team.
+    </p>
   </section>
 
   <!-- Skills -->
   <section id="skills" class="section">
     <h2>Skills</h2>
+
+    <h3>Languages</h3>
     <ul>
+      <li>Core Java</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>R</li>
+      <li>SQL</li>
+    </ul>
+
+    <h3>Frontend</h3>
+    <ul>
+      <li>React</li>
+      <li>Flutter</li>
       <li>HTML</li>
       <li>CSS</li>
-      <li>JavaScript</li>
+    </ul>
+
+    <h3>Backend and Databases</h3>
+    <ul>
+      <li>Node.js</li>
+      <li>Full Stack Development</li>
+      <li>SQL</li>
+      <li>NoSQL</li>
+    </ul>
+
+    <h3>Specialized</h3>
+    <ul>
+      <li>Game Programming</li>
+      <li>Data Research (R Programming)</li>
     </ul>
   </section>
 
@@ -49,15 +92,39 @@
   <section id="projects" class="section">
     <h2>Projects</h2>
     <div class="projects-grid">
-      <div class="project-card">Project 1</div>
-      <div class="project-card">Project 2</div>
-      <div class="project-card">Project 3</div>
+
+      <div class="project-card">
+        <h3>TASK 1 | Personal Portfolio Website</h3>
+        <p>A multi-section portfolio (Home, About, Skills, Projects, Contact) built with HTML, CSS and JavaScript. Fully responsive, with a navigation bar, smooth scrolling, dark/light mode and a validated contact form.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>TASK 2 | To-Do List / Task Manager App</h3>
+        <p>An app to add, edit, delete and mark tasks as complete. Uses JavaScript to update the UI dynamically, saves tasks so they persist after refresh, and includes All, Active and Completed filters with a task counter.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>TASK 3 | Weather App using API</h3>
+        <p>A weather app where users search for any city. Fetches current weather and forecast data from the OpenWeatherMap API and displays temperature, humidity, wind speed and weather icons, with proper error handling.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>TASK 4 | User Authentication System (Full Stack)</h3>
+        <p>Sign-up and login pages with form validation, a Node.js/Express back-end with REST API routes, and a database (MongoDB or MySQL). Passwords are hashed with bcrypt and protected routes use JWT.</p>
+      </div>
+
     </div>
   </section>
 
   <!-- Contact -->
   <section id="contact" class="section">
     <h2>Contact</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:vivek24cs@student.mes.ac.in">vivek24cs@student.mes.ac.in</a></p>
+      <p>Phone: +91 9137******</p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/vivek-singh-42aa49425" target="_blank">LinkedIn Profile</a></p>
+    </div>
+
     <form id="contact-form">
       <input type="text" id="name" placeholder="Your Name">
       <input type="email" id="email" placeholder="Your Email">

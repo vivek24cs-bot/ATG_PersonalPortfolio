@@ -1,21 +1,22 @@
+// ===== 1. Dark / Light Mode Toggle (Apple-style switch) =====
 const themeToggle = document.getElementById("theme-toggle");
 
-// Saved mode load karna
-if (localStorage.getItem("theme") === "dark") {
-  document.body.classList.add("dark-mode");
-  themeToggle.textContent = "☀️";
+function applyTheme(isDark) {
+  document.body.classList.toggle("dark-mode", isDark);
+  themeToggle.setAttribute("aria-pressed", isDark);
 }
 
-themeToggle.addEventListener("click", () => {
-  document.body.classList.toggle("dark-mode");
+// Saved mode load karna
+applyTheme(localStorage.getItem("theme") === "dark");
 
-  const isDark = document.body.classList.contains("dark-mode");
-  themeToggle.textContent = isDark ? "☀️" : "🌙";
+themeToggle.addEventListener("click", () => {
+  const isDark = !document.body.classList.contains("dark-mode");
+  applyTheme(isDark);
   localStorage.setItem("theme", isDark ? "dark" : "light");
 });
 
 // ===== 2. Smooth Scrolling (navbar links) =====
-document.querySelectorAll('.nav-links a').forEach(link => {
+document.querySelectorAll(".nav-links a").forEach((link) => {
   link.addEventListener("click", (e) => {
     e.preventDefault();
     const targetId = link.getAttribute("href");

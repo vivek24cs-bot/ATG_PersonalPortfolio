@@ -69,14 +69,120 @@ body {
   color: var(--primary);
 }
 
-.theme-btn {
-  background: none;
-  border: 2px solid var(--primary);
-  border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  font-size: 1.1rem;
+/* Theme Switch */
+.theme-switch {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  border: none;
+  border-radius: 32px;
+  background: #d1d5db;
   cursor: pointer;
+  padding: 0;
+  transition: background 0.3s;
+}
+
+body.dark-mode .theme-switch {
+  background: #374151;
+}
+
+.theme-switch .knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s;
+}
+
+body.dark-mode .theme-switch .knob {
+  transform: translateX(32px);
+}
+
+.theme-switch .icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+
+.theme-switch .sun { left: 8px; }
+.theme-switch .moon { right: 8px; }
+
+/* ===== Hero ===== */
+#home .tagline {
+  font-size: 1.3rem;
+  color: var(--text);
+  margin-top: 8px;
+}
+
+#home .intro {
+  max-width: 600px;
+  margin-top: 10px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+/* ===== Skills groups ===== */
+#skills h3 {
+  margin: 20px 0 10px;
+  color: var(--text);
+}
+
+/* ===== Project cards (text layout) ===== */
+.section-note {
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.project-card {
+  text-align: left;
+  padding: 24px;
+}
+
+.project-card h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+}
+
+/* ===== Contact info ===== */
+.contact-info {
+  margin-bottom: 25px;
+  line-height: 2;
+}
+
+.contact-info a {
+  color: var(--primary);
 }
 
 /* ===== Sections ===== */
@@ -125,9 +231,9 @@ h2 {
 
 .project-card {
   background: var(--card-bg);
-  padding: 40px 20px;
+  padding: 24px;
   border-radius: 10px;
-  text-align: center;
+  text-align: left;
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
